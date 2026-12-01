@@ -8,8 +8,7 @@
 
 <p>
   <a href="https://vishnuprasadkp.com/"><img src="https://img.shields.io/badge/Portfolio-vishnuprasadkp.com-8A2BE2?style=for-the-badge" /></a>
-  <a href="https://pub.dev/packages/screenshot_kit"><img src="https://img.shields.io/badge/pub.dev-screenshot__kit-0175C2?style=for-the-badge&logo=dart&logoColor=white" /></a>
-  <a href="https://pub.dev/packages/aws_iot_core"><img src="https://img.shields.io/badge/pub.dev-aws__iot__core-0175C2?style=for-the-badge&logo=dart&logoColor=white" /></a>
+  <a href="https://play.google.com/store/apps/developer?id=AppMavens"><img src="https://img.shields.io/badge/Google_Play-AppMavens-34A853?style=for-the-badge&logo=googleplay&logoColor=white" /></a>
   <a href="https://linkedin.com/in/vishnuprasad-kp"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:vishnuprasad.mukundan@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
@@ -18,71 +17,78 @@
 
 ## About
 
-Flutter and Dart developer from **Malappuram, Kerala, India**, building EV-charging and IoT products at **AIZOTEQ Solutions**. I work across the whole stack: Flutter apps, Node/Python backends, AWS IoT Core, MQTT and OCPP, down to charger firmware and device provisioning.
+I'm a Flutter and Dart developer from **Malappuram, Kerala, India**, building EV-charging and smart-home products at **AIZOTEQ Solutions**. My work spans the full stack — Flutter clients, Node.js and Python services, AWS IoT Core, MQTT and OCPP — through to device provisioning on the hardware side.
 
-Outside work I publish Dart packages, contribute to Flutter ecosystem projects, and build offline-first apps for Malayalam-speaking users — the kind of small, useful tools that work without a network or an account.
+Beyond my day job, I publish Dart packages to pub.dev, contribute to the Flutter ecosystem, and ship offline-first Android apps under the **AppMavens** label: small, dependable tools built for Malayalam-speaking users that work without a network connection or an account.
 
-- **Now:** EV charging apps, OCPP tooling and smart-home IoT at AIZOTEQ
-- **Previously:** statewide quiz and news platforms for Malayala Manorama, and a Kerala Govt. drug-prevention tip platform
-- **Focus:** Clean Architecture, BLoC, typed protocol clients, offline-first design
-- **Portfolio:** [vishnuprasadkp.com](https://vishnuprasadkp.com)
+- **Now:** EV-charging apps, OCPP tooling and smart-home IoT at AIZOTEQ
+- **Previously:** statewide quiz and news platforms for Malayala Manorama, and a Government of Kerala drug-prevention tip platform
+- **Approach:** Clean Architecture, BLoC, strongly typed protocol clients, offline-first by default
+
+<br/>
+
+> ### Published Android apps
+> My independent apps are published on Google Play under **AppMavens**.
+> **[Browse the full catalog on Google Play &rarr;](https://play.google.com/store/apps/developer?id=AppMavens)**
 
 ---
 
-## Published Packages & Open Source
+## Dart & Flutter Packages
 
-| Project | Description | Stack |
+| Package | What it does |
+|---|---|
+| [**screenshot_kit**](https://pub.dev/packages/screenshot_kit) [![pub](https://img.shields.io/pub/v/screenshot_kit?label=pub.dev)](https://pub.dev/packages/screenshot_kit) | Capture any widget, an entire scrollable view, or the full screen as PNG or JPEG. A drop-in successor to the `screenshot` package, with long-capture support built in. |
+| [**aws_iot_core**](https://pub.dev/packages/aws_iot_core) [![pub](https://img.shields.io/pub/v/aws_iot_core?label=pub.dev)](https://pub.dev/packages/aws_iot_core) | A production-grade AWS IoT Core client. Connects over SigV4-signed WebSockets using Cognito credentials, re-signs automatically on reconnect, and supports wildcard topics and Device Shadow. |
+| [**dart_ocpp**](https://pub.dev/packages/dart_ocpp) [![pub](https://img.shields.io/pub/v/dart_ocpp?label=pub.dev)](https://pub.dev/packages/dart_ocpp) | A complete OCPP 1.6-J and 2.0.1 implementation for both charge points and central systems over WebSocket, with helpers for migrating from 1.x to 2.x. |
+| [**flavorspec**](https://pub.dev/packages/flavorspec) [![pub](https://img.shields.io/pub/v/flavorspec?label=pub.dev)](https://pub.dev/packages/flavorspec) | Generate `pubspec.yaml` from per-flavor and per-platform overlays, so each build variant gets exactly the dependencies and assets it needs. |
+
+## Open-Source Projects
+
+| Project | What it does | Stack |
 |---|---|---|
-| [**screenshot_kit**](https://github.com/vishnuprasad0/screenshot_kit) [![pub](https://img.shields.io/pub/v/screenshot_kit?label=pub.dev)](https://pub.dev/packages/screenshot_kit) | Capture widgets, long scroll views and the whole screen as PNG/JPEG. Drop-in successor to the `screenshot` package. | Dart · Flutter |
-| [**aws_iot_core**](https://github.com/vishnuprasad0/aws_iot_core) [![pub](https://img.shields.io/pub/v/aws_iot_core?label=pub.dev)](https://pub.dev/packages/aws_iot_core) | AWS IoT Core client: SigV4 WebSockets with Cognito credentials, re-signing on reconnect, wildcard topics and Device Shadow. | Dart · Flutter |
-| [**dart_ocpp**](https://github.com/vishnuprasad0/dart_ocpp) | OCPP 1.6-J and 2.0.1 client/server over WebSocket, with 1.x → 2.x migration helpers. | Dart |
-| [**flavorspec**](https://github.com/vishnuprasad0/flavorspec) | Compose `pubspec.yaml` from per-flavor and per-platform overlays. | Dart |
-| [**lan-bee**](https://github.com/vishnuprasad0/lan-bee) | Open-source LAN messenger for Android, Windows and macOS, compatible with BeeBEEP. GPL v3. | Dart · Flutter |
-| [**openlaser-jcz**](https://github.com/vishnuprasad0/openlaser-jcz) | Browser-based laser software for JCZ fiber galvo markers, over WebUSB. | TypeScript |
+| **LAN Bee** &nbsp; [Google Play](https://play.google.com/store/apps/details?id=com.appmavens.lanbee) · [Source](https://github.com/vishnuprasad0/lan-bee) | A serverless LAN messenger for Android, Windows and macOS. Chat and share files with anyone on the same network, fully interoperable with BeeBEEP. Licensed GPL v3. | Flutter |
+| [**openlaser-jcz**](https://github.com/vishnuprasad0/openlaser-jcz) | Drive JCZ fiber galvo laser markers straight from the browser over WebUSB — no vendor software or drivers required. | TypeScript |
 
 ---
 
 ## EV Charging & IoT
 
-| Project | Description | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| [**Aizo Plug**](https://play.google.com/store/search?q=aizo%20plug&c=apps) | EV charging app: QR quick-charge, station map, live status over MQTT/WebSockets, Bluetooth pairing, session stats, payments. [Case study](https://vishnuprasadkp.com/work/ev-charging-app-aizoteq) | Flutter · OCPP · MQTT · BLE |
-| [**Aizo Host**](https://play.google.com/store/apps/details?id=com.aizoteq.aizohost) | Charging-station host app: station management, live stats, QR and RFID. | Flutter |
-| [**Aizo Home**](https://play.google.com/store/apps/details?id=com.aizoteq.aizohome) | Full-featured smart home / IoT app. | Flutter |
-| **Aizo Lab** | IoT lab and experimentation app. | Flutter |
-| **S3 Charger Firmware** | EV charger firmware. | C++ |
-| **Certificate Service** | AWS IoT device provisioner: certificates, firmware and SPIFFS flashing (PyQt6 GUI + CLI). | Python |
-| **HA Test Bench** | Local Home Assistant + MQTT test bench with simulated smart-home devices. | Python |
+| [**Aizo Plug**](https://play.google.com/store/search?q=aizo%20plug&c=apps) | The driver-facing EV charging app: start a session by scanning a QR code, find nearby stations on a map, follow live charging status, pair with chargers over Bluetooth, and pay in-app. | Flutter · OCPP · MQTT · BLE |
+| [**Aizo Host**](https://play.google.com/store/apps/details?id=com.aizoteq.aizohost) | The operator app for charging-station hosts: manage stations, monitor live usage and revenue, and handle QR and RFID access. | Flutter |
+| [**Aizo Home**](https://play.google.com/store/apps/details?id=com.aizoteq.aizohome) | A complete smart-home app for controlling, scheduling and monitoring connected devices. | Flutter |
+| **Aizo Lab** | An internal sandbox for prototyping new IoT features and device integrations. | Flutter |
+| **Certificate Service** | A provisioning tool for AWS IoT devices that issues certificates and flashes firmware and SPIFFS images, available as a PyQt6 desktop app and a CLI. | Python |
+| **HA Test Bench** | A local Home Assistant and MQTT environment with simulated smart-home devices, for testing integrations without real hardware. | Python |
 
 ---
 
 ## Consumer & Utility Apps
 
-Offline-first apps, most of them Malayalam-first, built for everyday use in Kerala.
+Offline-first, mostly Malayalam-first apps built for everyday life in Kerala. See the full published list on [Google Play](https://play.google.com/store/apps/developer?id=AppMavens).
 
-| App | Description | Stack |
+| App | What it does | Stack |
 |---|---|---|
-| **Marunnu** | Malayalam-first medicine reminder for elderly parents, with missed-dose alerts to family caregivers. | Flutter · Firebase |
-| **Akshara** | Offline Malayalam word puzzle with aksharam-aware tiles and a daily puzzle. | Flutter |
-| **Tumtum — Learn & Play** | Offline-first English and Malayalam learning games for ages 2–6. Content feed: [tumtum-content](https://github.com/vishnuprasad0/tumtum-content). | Flutter · Rive |
-| **Raseethu** | Offline bill and warranty vault with on-device receipt text recognition and expiry reminders. | Flutter |
-| **Sammanam** | Offline gift-money ledger for weddings and functions. | Flutter |
-| **Vaidyuthi** | Offline Kerala electricity bill estimator and meter-reading log (Malayalam + English). | Flutter |
-| **Bhoomi** | Kerala land area converter, plot area from survey measurements, and stamp duty estimates (Malayalam + English). | Flutter |
-| **Bee Beep** | Messaging app. | Flutter |
-| [**SKV Rockies**](https://play.google.com/store/apps/details?id=com.skv.rockies) | School radio app for SKV LPS Kundara, Kollam: streaming, offline cache, dynamic playlists. [Case study](https://vishnuprasadkp.com/work/school-radio-app) | Flutter · Firebase |
+| **Marunnu** | A Malayalam-first medicine reminder designed for elderly parents, which alerts family caregivers when a dose is missed. | Flutter · Firebase |
+| **Akshara** | An offline Malayalam word puzzle whose tiles understand aksharams (Malayalam syllables), with a fresh puzzle every day. | Flutter |
+| **Tumtum — Learn & Play** | Playful English and Malayalam learning games for children aged 2–6, designed to work offline. | Flutter · Rive |
+| **Raseethu** | A private vault for bills and warranties that reads receipts on-device and reminds you before a warranty expires. | Flutter |
+| **Sammanam** | A simple ledger for gift money received and given at weddings and family functions. | Flutter |
+| **Vaidyuthi** | Estimate your KSEB electricity bill and keep a log of meter readings, in Malayalam or English. | Flutter |
+| **Bhoomi** | Convert between Kerala land units, calculate plot area from survey measurements, and estimate stamp duty, in Malayalam or English. | Flutter |
+| **Bee Beep** | A lightweight cross-platform messaging app. | Flutter |
+| [**SKV Rockies**](https://play.google.com/store/apps/details?id=com.skv.rockies) | The school radio app for SKV LPS Kundara, Kollam, with live streaming, offline playback and curated playlists. | Flutter · Firebase |
 
 ---
 
 ## Games
 
-| Game | Description | Stack |
+| Game | What it is | Stack |
 |---|---|---|
-| **Puzzle Trio** | Free offline puzzle trio for Android: One Line, Untangle and Color Pour. 300 levels plus daily puzzles. | Flutter |
-| **Chundan** | Rhythm-rowing snake boat race on the Kerala backwaters. Offline. | Flutter · Flame |
-| **Bouncy Bean** (roly_quest) | Ball adventure game for Android. | Flutter |
-| **Mini Militia Flutter** | 2D LAN jetpack arena shooter. | Flutter · Flame |
-| **Mad Birds** | Physics game project. | Flutter |
+| **Puzzle Trio** | Three classic logic puzzles in one free, offline app — One Line, Untangle and Color Pour — with 300 handcrafted levels and daily challenges. | Flutter |
+| **Bouncy Bean** | A physics-driven ball adventure for Android. | Flutter |
+| **Mini Militia Flutter** | A fast-paced 2D jetpack arena shooter with local multiplayer over LAN. | Flutter · Flame |
 
 ---
 
@@ -90,47 +96,33 @@ Offline-first apps, most of them Malayalam-first, built for everyday use in Kera
 
 | Project | What it will do |
 |---|---|
-| **ChargeProbe** | Turn a phone into a temporary OCPP central system to commission EV chargers. Built on `dart_ocpp`. |
-| **PlugRevive** | Local control and Wi-Fi re-setup for Wemo devices after the cloud shutdown. |
-| **Lanhub** | Local control and energy cost for ESPHome, Tasmota and Shelly devices — no cloud, no Home Assistant. |
-| **PrintGlance** | LAN-only 3D-print progress as Android Live Updates. |
-| **Readout** | Offline camera app that reads LCD / 7-segment displays aloud for blind and low-vision users. |
+| **ChargeProbe** | Turn a phone into a temporary OCPP central system so installers can commission EV chargers on site. Built on `dart_ocpp`. |
+| **PlugRevive** | Restore local control and Wi-Fi setup for Wemo smart plugs after the manufacturer's cloud shutdown. |
+| **Lanhub** | Local control and energy-cost tracking for ESPHome, Tasmota and Shelly devices — no cloud and no Home Assistant required. |
 
 ---
 
-## Backend & Infrastructure
+## Backend
 
-| Project | Description | Stack |
+| Project | What it does | Stack |
 |---|---|---|
-| **Aizo Plug Backend** | Backend services for the EV charging apps. | Node.js |
-| **WhatsApp OTP Auth** | Cognito `CUSTOM_AUTH` Lambda triggers with WhatsApp OTP delivery via AWS End User Messaging Social. | Node.js · AWS Lambda |
-| **Rebuild India Backend** | Backend project. | Python |
-| **Portfolio** | [vishnuprasadkp.com](https://vishnuprasadkp.com) | TypeScript |
-| **Trainers Lab** | Training lab app. | TypeScript |
+| **Aizo Plug Backend** | The API and real-time services behind the Aizo EV-charging apps. | Node.js |
+| **Rebuild India Backend** | Backend services for a civic platform. | Python |
+| **Portfolio** | My personal site at [vishnuprasadkp.com](https://vishnuprasadkp.com). | TypeScript |
 
 ---
 
 ## Contributions & Forks
 
-Upstream projects I have forked to contribute fixes or maintain patches. These belong to their original authors.
+Upstream projects I've forked to contribute fixes or maintain patches. All credit for these projects belongs to their original authors.
 
-| Repository | Upstream |
+| Fork | Upstream |
 |---|---|
-| [flutter](https://github.com/vishnuprasad0/flutter) | [flutter/flutter](https://github.com/flutter/flutter) |
 | [fl_chart](https://github.com/vishnuprasad0/fl_chart) | [imaNNeo/fl_chart](https://github.com/imaNNeo/fl_chart) |
 | [flutter-permission-handler](https://github.com/vishnuprasad0/flutter-permission-handler) | [Baseflow/flutter-permission-handler](https://github.com/Baseflow/flutter-permission-handler) |
 | [flutter_local_notifications](https://github.com/vishnuprasad0/flutter_local_notifications) | [MaikuB/flutter_local_notifications](https://github.com/MaikuB/flutter_local_notifications) |
 | [very_good_cli](https://github.com/vishnuprasad0/very_good_cli) | [VeryGoodOpenSource/very_good_cli](https://github.com/VeryGoodOpenSource/very_good_cli) |
-| [piko](https://github.com/vishnuprasad0/piko) | [crimera/piko](https://github.com/crimera/piko) — Morphe patches for Twitter (Java) |
-
----
-
-## Selected Case Studies
-
-- [EV Charging App — AIZOTEQ](https://vishnuprasadkp.com/work/ev-charging-app-aizoteq) — IoT, MQTT, OCPP
-- [Manorama QFactor](https://vishnuprasadkp.com/work/manorama-qfactor) — statewide real-time quiz platform with leaderboards
-- [Manorama NewsNinja](https://vishnuprasadkp.com/work/manorama-newsninja) — educational news platform, Django + Flutter, built and deployed solo
-- [School Radio App](https://vishnuprasadkp.com/work/school-radio-app) — audio streaming for schools, Flutter + Firebase
+| [piko](https://github.com/vishnuprasad0/piko) | [crimera/piko](https://github.com/crimera/piko) |
 
 ---
 
@@ -144,7 +136,6 @@ Upstream projects I have forked to contribute fixes or maintain patches. These b
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
@@ -155,7 +146,6 @@ Upstream projects I have forked to contribute fixes or maintain patches. These b
 </p>
 <p>
   <img src="https://img.shields.io/badge/AWS_IoT_Core-FF9900?style=flat-square&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=awslambda&logoColor=white" />
   <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" />
   <img src="https://img.shields.io/badge/OCPP-1.6_%7C_2.0.1-orange?style=flat-square" />
   <img src="https://img.shields.io/badge/Bluetooth_LE-0082FC?style=flat-square&logo=bluetooth&logoColor=white" />
@@ -176,7 +166,7 @@ Upstream projects I have forked to contribute fixes or maintain patches. These b
 
 <div align="center">
 
-[vishnuprasadkp.com](https://vishnuprasadkp.com) · [LinkedIn](https://linkedin.com/in/vishnuprasad-kp) · [Email](mailto:vishnuprasad.mukundan@gmail.com)
+[vishnuprasadkp.com](https://vishnuprasadkp.com) · [AppMavens on Google Play](https://play.google.com/store/apps/developer?id=AppMavens) · [LinkedIn](https://linkedin.com/in/vishnuprasad-kp) · [Email](mailto:vishnuprasad.mukundan@gmail.com)
 
 Malappuram, Kerala, India · Open to remote work
 
